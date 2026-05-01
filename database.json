@@ -1,0 +1,55 @@
+{
+  "1278739378050564207": {
+    "strikes": [
+      {
+        "motivo": "isso",
+        "staff": "ylisboaxz",
+        "data": "27/04/2026, 23:51:05"
+      }
+    ]
+  },
+  "1420392546093498472": {
+    "strikes": [
+      {
+        "motivo": "comportamento toxico",
+        "staff": "euzuma1",
+        "data": "27/04/2026, 23:53:09"
+      }
+    ]
+  },
+  "771469786097254443": {
+    "strikes": [],
+    "removidos": [
+      {
+        "motivo": "teste",
+        "removidoPor": "euzuma1",
+        "removidoPorId": "771469786097254443",
+        "dataRemocao": "28/04/2026, 01:32:41"
+      }
+    ]
+  },
+  "1034253307327291412": {
+    "strikes": []
+  },
+  "779369559253712898": {
+    "strikes": [],
+    "removidos": [
+      {
+        "motivo": "teste",
+        "removidoPor": "euzuma1",
+        "removidoPorId": "771469786097254443",
+        "dataRemocao": "28/04/2026, 01:29:51"
+      }
+    ]
+  },
+  "1107127951360790679": {
+    "strikes": [
+      {
+        "motivo": "s",
+        "staffTag": "euzuma1",
+        "staffId": "771469786097254443",
+        "data": "28/04/2026, 02:38:59"
+      }
+    ]
+  }
+}
